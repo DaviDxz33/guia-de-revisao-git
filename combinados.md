@@ -1,4 +1,5 @@
 # Combinados da dupla
 
+ docs/dia-a-2
 Dia de estudo: terça-feira
-Horário: depois da aula de terça
+
